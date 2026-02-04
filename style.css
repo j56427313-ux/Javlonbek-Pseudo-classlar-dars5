@@ -1,0 +1,122 @@
+*{
+    margin: 0px;
+    
+}
+
+header{
+    height: 116px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ABA5A5;
+    align-items: center;
+}
+
+.logo img{
+    width: 168px;
+    height: 45px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: red;
+}
+li{
+    list-style: none;
+}
+
+.left{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+}
+
+.right p{
+    margin-right: 30px;
+    background-color: #D9D9D9;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100px;
+    text-align: center;
+}
+
+.right p:hover{
+    background-color: red;
+    color: white;
+}
+.mavzu{
+    background-color: #D9D9D9;
+    width: 794px;
+    height: 93px;
+    border-radius: 50px;
+    margin-top: 120px;
+    margin-left: 321px;
+    font-size: 44px;text-align: center;
+    padding-top: 50px;
+    color:#A24949;
+    font-weight: bold;
+}
+
+.cards{
+    display: flex;
+    gap: 50px;
+    margin-left: 200px;
+    margin-top: 98PX;
+}
+
+.card1 img{
+    width: 353px;
+    height: 189px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.card1{
+    background-color: #D9D9D9;
+    width: 353px;
+    border-radius: 20px;
+    border-top-left-radius: 20px;
+    height: 450px;
+}
+.card1 h2{
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-weight: bolder;
+}
+.card1 p{
+    font-size: 20px;
+    text-align: center;
+}
+button{
+margin-left: 90px;
+margin-top: 30px;
+width: 180px;
+height:26px ;
+border-radius: 20px;
+font-weight: bold;
+}
+.mavzu:hover{
+    background-color: red;
+    width: 794px;
+    height: 93px;
+    border-radius: 50px;
+    margin-top: 120px;
+    margin-left: 321px;
+    color: white;
+    font-weight: bolder;
+}
+.card1:hover{
+    background-color: blue;
+    color: white;
+}
+button:hover{
+    background-color: red;
+    border:3px aqua solid;
+    color: white;
+}
